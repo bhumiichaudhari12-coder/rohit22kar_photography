@@ -121,7 +121,7 @@ header {
     padding: 140px 10% 100px;
     background:
         linear-gradient(90deg, #100e0bdc, #100e0b35),
-        url("images/hero.jpg") center/cover no-repeat;
+        url("hero.jpg") center/cover no-repeat;
 }
 
 .hero-content {
